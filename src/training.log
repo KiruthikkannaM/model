@@ -1,0 +1,33 @@
+2026-02-08 11:38:33,764 - INFO - Loaded 1911189 food items
+2026-02-08 11:38:48,984 - INFO - Trainer initialized successfully
+2026-02-08 11:38:48,984 - INFO - ================================================================================
+2026-02-08 11:38:48,984 - INFO - Starting training...
+2026-02-08 11:38:48,984 - INFO - ================================================================================
+2026-02-08 11:39:06,493 - INFO - Episode 0000 | Reward:  -11.01 | Health:  25.4 | Steps:  15 | Policy Loss: -0.0188
+2026-02-08 11:42:00,400 - INFO - Episode 0010 | Reward:   -2.07 | Health:  46.8 | Steps:  13 | Policy Loss: -0.0215
+2026-02-08 11:44:51,125 - INFO - Episode 0020 | Reward:  -17.59 | Health:  12.7 | Steps:  16 | Policy Loss: -0.0426
+2026-02-08 11:46:14,650 - INFO - Loaded 1911189 food items
+2026-02-08 11:46:22,763 - INFO - Trainer initialized successfully
+2026-02-08 11:46:22,763 - INFO - ================================================================================
+2026-02-08 11:46:22,763 - INFO - Starting training...
+2026-02-08 11:46:22,763 - INFO - ================================================================================
+2026-02-08 11:46:35,180 - INFO - Episode 0000 | Reward:  -13.10 | Health:  17.2 | Steps:  17 | Policy Loss: -0.0096
+2026-02-08 11:48:28,718 - INFO - Episode 0010 | Reward:   -6.57 | Health:  32.2 | Steps:  11 | Policy Loss: -0.0066
+2026-02-08 11:50:27,785 - INFO - Episode 0020 | Reward:   -3.93 | Health:  36.1 | Steps:  16 | Policy Loss: -0.0158
+2026-02-08 11:52:27,811 - INFO - Episode 0030 | Reward:   -2.85 | Health:  43.9 | Steps:  16 | Policy Loss: -0.0232
+2026-02-08 11:54:26,392 - INFO - Episode 0040 | Reward:  -10.56 | Health:  24.8 | Steps:  21 | Policy Loss: -0.0334
+2026-02-08 11:56:23,807 - INFO - Episode 0050 | Reward:  -15.97 | Health:  12.0 | Steps:  19 | Policy Loss: -0.0463
+2026-02-08 11:56:23,808 - INFO - Running evaluation for 10 episodes...
+2026-02-08 11:56:45,520 - INFO - Evaluation: Reward=-23.68 ± 1.26, Health=0.45
+2026-02-08 11:56:47,360 - INFO - ✓ New best model saved (episode 50)
+2026-02-08 11:58:42,968 - INFO - Episode 0060 | Reward:   -2.30 | Health:  43.2 | Steps:  12 | Policy Loss: -0.0608
+2026-02-08 12:00:26,811 - INFO - Episode 0070 | Reward:   -2.16 | Health:  50.9 | Steps:  12 | Policy Loss: -0.0731
+2026-02-08 12:02:16,324 - INFO - Episode 0080 | Reward:   -0.60 | Health:  58.1 | Steps:  14 | Policy Loss: -0.0632
+2026-02-08 12:04:05,990 - INFO - Episode 0090 | Reward:  -14.57 | Health:  16.6 | Steps:  15 | Policy Loss: -0.0810
+2026-02-08 12:05:37,184 - INFO - Running evaluation for 50 episodes...
+2026-02-08 12:06:31,376 - INFO - Evaluation: Reward=-1.04 ± 0.00, Health=47.57
+2026-02-08 12:06:31,377 - INFO - ================================================================================
+2026-02-08 12:06:31,378 - INFO - Training completed!
+2026-02-08 12:06:31,379 - INFO - Best evaluation reward: -23.68
+2026-02-08 12:06:31,379 - INFO - Final evaluation: -1.04 ± 0.00
+2026-02-08 12:06:31,379 - INFO - ================================================================================
